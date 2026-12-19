@@ -1,0 +1,23 @@
+﻿ten_cot,cot_nguon,kieu_y_nghia,don_vi,mo_ta,vai_tro,so_o_thieu,so_o_da_dien
+ma_nha,PID,Chuỗi,Mã,Mã thửa bất động sản. Giữ dạng chuỗi để bảo toàn số 0 đầu.,Định danh,0,0
+dien_tich_dat_ft2,Lot Area,Số,ft²,Diện tích toàn bộ lô đất.,Đầu vào,0,0
+chieu_rong_mat_tien_ft,Lot Frontage,Số,ft,Chiều dài mặt tiếp giáp đường của bất động sản.,Đầu vào,0,490
+dien_tich_su_dung_ft2,Gr Liv Area,Số,ft²,Diện tích sinh hoạt trên mặt đất. Không gồm tầng hầm.,Đầu vào,0,0
+dien_tich_tang_ham_ft2,Total Bsmt SF,Số,ft²,Tổng diện tích tầng hầm. Giá trị 0 có nghĩa là không có diện tích tầng hầm.,Đầu vào,0,1
+so_phong_ngu,Bedroom AbvGr,Số,Phòng,Số phòng ngủ trên mặt đất. Không tính phòng ngủ dưới tầng hầm.,Đầu vào,0,0
+so_phong_tam_day_du,Full Bath,Số,Phòng,Số phòng tắm đầy đủ trên mặt đất. Không gồm tầng hầm.,Đầu vào,0,0
+so_phong_tam_nua,Half Bath,Số,Phòng,Số phòng vệ sinh dạng half-bath trên mặt đất.,Đầu vào,0,0
+tong_so_phong,TotRms AbvGrd,Số,Phòng,Tổng số phòng trên mặt đất. Không bao gồm phòng tắm.,Đầu vào,0,0
+so_cho_do_xe,Garage Cars,Số,Xe,Sức chứa gara tính theo số xe.,Đầu vào,0,1
+dien_tich_gara_ft2,Garage Area,Số,ft²,Diện tích gara.,Đầu vào,0,1
+nam_xay_dung,Year Built,Số,Năm,Năm xây dựng ban đầu.,Đầu vào,0,0
+nam_cai_tao,Year Remod/Add,Số,Năm,Năm cải tạo hoặc mở rộng. Bằng năm xây dựng nếu chưa cải tạo.,Đầu vào,0,0
+chat_luong_tong_the,Overall Qual,Số,Điểm 1–10,Đánh giá chất lượng vật liệu và mức hoàn thiện. Điểm cao hơn là chất lượng tốt hơn.,Đầu vào,0,0
+tinh_trang_tong_the,Overall Cond,Số,Điểm 1–10,Đánh giá tình trạng chung của căn nhà. Điểm cao hơn là tình trạng tốt hơn.,Đầu vào,0,0
+khu_vuc,Neighborhood,Chuỗi,Mã khu vực,Mã khu vực trong thành phố Ames. Xem bảng mã bên dưới.,Đầu vào,0,0
+kieu_nha,House Style,Chuỗi,Mã kiểu,Kiểu tầng và bố cục căn nhà. Xem bảng mã bên dưới.,Đầu vào,0,0
+loai_cong_trinh,Bldg Type,Chuỗi,Mã loại,Loại công trình nhà ở. Xem bảng mã bên dưới.,Đầu vào,0,0
+dieu_hoa_trung_tam,Central Air,Chuỗi,Y/N,Y: có điều hòa trung tâm. N: không có.,Đầu vào,0,0
+thang_ban,Mo Sold,Số,Tháng 1–12,Tháng thực hiện giao dịch bán.,Đầu vào,0,0
+nam_ban,Yr Sold,Số,Năm,Năm giao dịch trong giai đoạn 2006–2010.,Đầu vào,0,0
+gia_ban_usd,SalePrice,Số,USD,"Giá bán thực tế của toàn bộ bất động sản. Đây là biến mục tiêu, không đưa vào X.",Mục tiêu,0,0

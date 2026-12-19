@@ -1,0 +1,26 @@
+{
+  "rows": 2930,
+  "columns": 22,
+  "train_rows": 2344,
+  "test_rows": 586,
+  "test_size": 0.2,
+  "random_state": 42,
+  "filled_cells": 493,
+  "missing_after": 0,
+  "medians": {
+    "chieu_rong_mat_tien_ft": 68.0,
+    "dien_tich_tang_ham_ft2": 988.0,
+    "so_cho_do_xe": 2.0,
+    "dien_tich_gara_ft2": 476.0
+  },
+  "existing_values_unchanged": true,
+  "identifiers_and_target_unchanged": true,
+  "source_sha256": "e184ceef5d86557e252820a23a300c22e64eb234cccb5fd7963be56834bfb08a",
+  "csv_sha256": "3212a4d7b3abcecc6651797b308edee1e53d58c6579197ddfbf74cfbae0e236d",
+  "excel_csv_match_all_cells": true,
+  "all_existing_cells_formulas_styles_panes_links_preserved": true,
+  "visual_review_passed": true,
+  "excel_missing_counts_all_zero": true,
+  "xlsx_sha256": "2f14fff29cbd952c54160ffe4ee8f77f241d8c6f0eaf38fe3fb7760096456ec6",
+  "note": "Tệp đã xử lý giữ nguyên 2.930 dòng, 22 cột. Chỉ 493 ô trống được điền bằng trung vị của train; giá trị điền là ước lượng."
+}
