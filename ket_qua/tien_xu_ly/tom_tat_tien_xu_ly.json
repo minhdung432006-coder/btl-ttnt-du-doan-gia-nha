@@ -1,0 +1,26 @@
+{
+  "rows": 2930,
+  "columns": 22,
+  "train_rows": 2344,
+  "test_rows": 586,
+  "test_size": 0.2,
+  "random_state": 42,
+  "filled_cells": 493,
+  "missing_after": 0,
+  "train_shape": [
+    2344,
+    59
+  ],
+  "test_shape": [
+    586,
+    59
+  ],
+  "medians_used": {
+    "chieu_rong_mat_tien_ft": 68.0,
+    "dien_tich_tang_ham_ft2": 988.0,
+    "so_cho_do_xe": 2.0,
+    "dien_tich_gara_ft2": 476.0
+  },
+  "raw_sha256": "e184ceef5d86557e252820a23a300c22e64eb234cccb5fd7963be56834bfb08a",
+  "clean_sha256": "3212a4d7b3abcecc6651797b308edee1e53d58c6579197ddfbf74cfbae0e236d"
+}
