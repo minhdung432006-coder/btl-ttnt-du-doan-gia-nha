@@ -20,7 +20,7 @@ Bài tập lớn học phần Trí tuệ nhân tạo, Đại học Công nghiệ
 ## Tài liệu nộp bài
 
 - [Báo cáo Word](tai_lieu/Bao_cao_Nhom_3_Du_doan_gia_nha.docx)
-- [PowerPoint 13 slide](tai_lieu/Thuyet_trinh_Nhom_3_Du_doan_gia_nha_13_slide.pptx)
+- (tai_lieu/Thuyet_trinh_Nhom_3_Du_doan_gia_nha.pptx)
 - [Bảng kiểm thử Excel](kiem_thu/Bang_kiem_thu_Nhom_3_Du_doan_gia_nha.xlsx)
 - [Dữ liệu CSV đã xử lý](du_lieu/Du_lieu_gia_nha_Ames_da_xu_ly.csv)
 - [Dữ liệu Excel và mô tả](du_lieu/Du_lieu_gia_nha_Ames_da_xu_ly.xlsx)
